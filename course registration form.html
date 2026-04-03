@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #c3c5cc, #2a8f91);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(10, 10, 10);
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+        }
+
+        fieldset {
+            width: 500px;
+            border: 2px solid #333;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select, textarea {
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        input:required {
+            border: 2px solid red;
+        }
+
+        input:optional {
+            border: 2px dashed green;
+        }
+
+        input:focus {
+            background-color: #e0f7fa;
+        }
+
+        select {
+            width: 200px;
+        }
+
+        button, input[type="submit"], input[type="reset"] {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 8px;
+            background: #151315;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover, input[type="submit"]:hover {
+            background: #5757a7;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div>
+<h1>COURSE REGISTRATION FORM</h1>
+
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+<table>
+<tr>
+<td>First Name</td>
+<td><input type="text" placeholder="ex: Savita" required></td>
+</tr>
+
+<tr>
+<td>Surname</td>
+<td><input type="text" required></td>
+</tr>
+
+<tr>
+<td>Mobile</td>
+<td><input type="tel" required></td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td><input type="email" required></td>
+</tr>
+
+<tr>
+<td>Password</td>
+<td><input type="password" minlength="8" required></td>
+</tr>
+
+<tr>
+<td>Confirm Password</td>
+<td><input type="password" required></td>
+</tr>
+
+<tr>
+<td>DOB</td>
+<td><input type="date" required></td>
+</tr>
+
+<tr>
+<td>Age</td>
+<td><input type="number" min="18" max="100" required></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Others
+</td>
+</tr>
+
+<tr>
+<td>Country</td>
+<td>
+<select>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+<option>Australia</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Upload Image</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td><input type="reset"></td>
+</tr>
+
+</table>
+</fieldset>
+
+<fieldset>
+<legend>Course Details</legend>
+
+<select>
+<option>Java</option>
+<option>Core Java</option>
+<option>Advanced Java</option>
+</select><br><br>
+
+<label>Delivery Mode:</label>
+<input type="radio" name="mode"> Online
+<input type="radio" name="mode"> Offline<br><br>
+
+<label>Comments:</label><br>
+<textarea rows="3" cols="40"></textarea>
+
+</fieldset>
+
+<input type="submit" value="Submit">
+
+</form>
+</div>
+
+</body>
+</html>
